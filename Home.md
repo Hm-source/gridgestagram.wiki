@@ -6,8 +6,8 @@ Welcome to the gridgestagram wiki!
 - [프로젝트 구조](https://github.com/Hm-source/gridgestagram/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%86%8C%EA%B0%9C#%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B5%AC%EC%A1%B0)
 
 # 아키텍처
-- [아키텍처 설계 철학](https://github.com/Hm-source/gridgestagram/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%86%8C%EA%B0%9C#%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98-%ED%8C%A8%ED%84%B4--%EC%84%A4%EA%B3%84-%EC%B2%A0%ED%95%99)
-- [아키텍처](https://github.com/Hm-source/gridgestagram/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%86%8C%EA%B0%9C#system-architecture)
+- [아키텍처 설계 철학](https://github.com/Hm-source/gridgestagram/wiki/%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98#%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98-%ED%8C%A8%ED%84%B4--%EC%84%A4%EA%B3%84-%EC%B2%A0%ED%95%99)
+- [시스템 아키텍처](https://github.com/Hm-source/gridgestagram/wiki/%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98#system-architecture)
 
 # 문제 해결 및 성능 개선
 - [Redis 좋아요 캐싱]()
