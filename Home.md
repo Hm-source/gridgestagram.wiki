@@ -10,7 +10,7 @@ Welcome to the gridgestagram wiki!
 - [시스템 아키텍처](https://github.com/Hm-source/gridgestagram/wiki/%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98#system-architecture)
 
 # 문제 해결 및 성능 개선
-- [Redis 좋아요 캐싱]()
+- [Redis 좋아요 캐싱](https://github.com/Hm-source/gridgestagram/wiki/%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0-%EB%B0%8F-%EC%84%B1%EB%8A%A5-%EA%B0%9C%EC%84%A0#redis-%EC%A2%8B%EC%95%84%EC%9A%94-%EC%BA%90%EC%8B%B1)
 - [QueryDSL 동적 검색]()
 - [AOP 로깅]()
 - [OAuth를 개발하며]()
